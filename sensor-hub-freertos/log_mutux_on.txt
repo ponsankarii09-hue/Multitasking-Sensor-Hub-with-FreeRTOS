@@ -1,0 +1,420 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+=== MUTEX ON ===
+[HEARTBEAT] value=1
+[REPORT] t=529 ax=0 ay=0 az=16384 temp=0.0
+[REPORT] t=629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=2
+[REPORT] t=1029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=3
+[REPORT] t=1529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=1929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=4
+[REPORT] t=2029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=5
+[REPORT] t=2529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=2929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=6
+[REPORT] t=3029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=7
+[REPORT] t=3529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=3929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=8
+[REPORT] t=4029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=9
+[REPORT] t=4529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=4929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=10
+[REPORT] t=5029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5429 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=1
+[HEARTBEAT] value=11
+[REPORT] t=5529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5629 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=2
+[REPORT] t=5729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=5929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=12
+[REPORT] t=6029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=13
+[REPORT] t=6529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=6929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=14
+[REPORT] t=7029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=15
+[REPORT] t=7529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=7929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=16
+[REPORT] t=8029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=17
+[REPORT] t=8529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=8929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=18
+[REPORT] t=9029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=19
+[REPORT] t=9529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=9929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=20
+[REPORT] t=10029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=21
+[REPORT] t=10529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=10929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=22
+[REPORT] t=11029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=23
+[REPORT] t=11529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=11929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=24
+[REPORT] t=12029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=25
+[REPORT] t=12529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=12929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=26
+[REPORT] t=13029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=27
+[REPORT] t=13529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=13929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=28
+[REPORT] t=14029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=29
+[REPORT] t=14529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=14929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=30
+[REPORT] t=15029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=31
+[REPORT] t=15529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=15929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=32
+[REPORT] t=16029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=33
+[REPORT] t=16529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=16929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=34
+[REPORT] t=17029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=35
+[REPORT] t=17529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=17929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=36
+[REPORT] t=18029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=37
+[REPORT] t=18529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=18929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=38
+[REPORT] t=19029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=39
+[REPORT] t=19529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=19929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=40
+[REPORT] t=20029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=41
+[REPORT] t=20529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20629 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=3
+[REPORT] t=20729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=20829 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=4
+[REPORT] t=20929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=42
+[REPORT] t=21029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=43
+[REPORT] t=21529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=21929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=44
+[REPORT] t=22029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=45
+[REPORT] t=22529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=22929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=46
+[REPORT] t=23029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=47
+[REPORT] t=23529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=23929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=48
+[REPORT] t=24029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=49
+[REPORT] t=24529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=24929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=50
+[REPORT] t=25029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=51
+[REPORT] t=25529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=25929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=52
+[REPORT] t=26029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26229 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=5
+[REPORT] t=26329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26429 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=6
+[HEARTBEAT] value=53
+[REPORT] t=26529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=26929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=54
+[REPORT] t=27029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27329 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=7
+[REPORT] t=27429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=55
+[REPORT] t=27529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27629 ax=0 ay=0 az=16384 temp=24.0
+[BUTTON] value=8
+[REPORT] t=27729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=27929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=56
+[REPORT] t=28029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=57
+[REPORT] t=28529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=28929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=58
+[REPORT] t=29029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=59
+[REPORT] t=29529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=29929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=60
+[REPORT] t=30029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=61
+[REPORT] t=30529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=30929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=62
+[REPORT] t=31029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=63
+[REPORT] t=31529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=31929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=64
+[REPORT] t=32029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=65
+[REPORT] t=32529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32729 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32829 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=32929 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=66
+[REPORT] t=33029 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33129 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33229 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33329 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33429 ax=0 ay=0 az=16384 temp=24.0
+[HEARTBEAT] value=67
+[REPORT] t=33529 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33629 ax=0 ay=0 az=16384 temp=24.0
+[REPORT] t=33729 ax=0 ay=0 az=16384 temp=24.0
