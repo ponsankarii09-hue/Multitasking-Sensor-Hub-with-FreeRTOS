@@ -1,391 +1,346 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=250&section=header&text=ESP32%20SENSOR%20HUB&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=REAL-TIME%20MULTITASKING%20WITH%20FREERTOS&descAlignY=60&descSize=16" width="100%"/>
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Multitasking%20Sensor%20Hub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=FreeRTOS%20%7C%20Synchronization%20%7C%20LittleFS%20%7C%20MQTT%20on%20ESP32&descAlignY=58&descSize=18)
 
-# ⚡ ESP32 MULTITASKING SENSOR HUB
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Priority-based+FreeRTOS+multitasking;Queues%2C+mutexes+and+ISR+semaphores;Flash+logging+with+file+rotation;MQTT+with+auto-reconnect+and+offline+buffer;Real+timing+data%2C+not+guesses)](https://git.io/typing-svg)
 
-### Real-Time Embedded Systems | FreeRTOS | Task Synchronization
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-Real--Time-2E8B57?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-HiveMQ-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![LittleFS](https://img.shields.io/badge/LittleFS-Flash%20Logging-0078D7?style=for-the-badge)
+![Wokwi](https://img.shields.io/badge/Simulated%20on-Wokwi-6C5CE7?style=for-the-badge)
 
-<br>
+### 🔗 [▶ Run the live simulation on Wokwi](https://wokwi.com/projects/483843474338632705)
 
-<a href="https://wokwi.com/projects/483843474338632705">
-<img src="https://img.shields.io/badge/🚀_RUN_LIVE_SIMULATION-00D4FF?style=for-the-badge&logo=wokwi&logoColor=black"/>
-</a>
-
-<a href="https://wokwi.com/projects/483843474338632705">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-WOKWI-blue?style=for-the-badge"/>
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/MICROCONTROLLER-ESP32-red?style=flat-square"/>
-<img src="https://img.shields.io/badge/RTOS-FREERTOS-green?style=flat-square"/>
-<img src="https://img.shields.io/badge/PROGRAMMING-C%2FC%2B%2B-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/SIMULATION-WOKWI-purple?style=flat-square"/>
-
-<br><br>
-
-**A practical implementation of real-time multitasking using ESP32 and FreeRTOS, featuring concurrent task execution, mutex synchronization, binary semaphores, and queue-based communication.**
-
-<br>
+*The link opens the latest firmware (Week 3). Weeks 1 and 2 are in their own folders.*
 
 </div>
 
 ---
 
-# 📌 01 | PROJECT OVERVIEW
+## 📖 Table of Contents
 
-The **ESP32 Multitasking Sensor Hub** is an embedded systems project that demonstrates the implementation of a Real-Time Operating System (RTOS) using an ESP32 microcontroller.
-
-The system uses FreeRTOS to execute multiple independent tasks concurrently. It collects accelerometer readings from an MPU6050 sensor, monitors temperature, detects button interrupts, controls an LED heartbeat, and reports sensor information through the Serial Monitor.
-
-To ensure reliable operation, the project implements:
-
-- Mutexes for shared resource protection.
-- Binary semaphores for interrupt-driven synchronization.
-- Queues for communication between tasks.
-- Periodic task scheduling using FreeRTOS.
-
-The project also includes a configurable mutex ON/OFF experiment to demonstrate the importance of synchronization in multitasking systems.
+1. [Project Overview](#-project-overview)
+2. [Hardware and Wiring](#-hardware-and-wiring)
+3. [Week 1: Tasks and Timing](#-week-1-tasks-and-timing)
+4. [Week 2: Synchronization](#-week-2-synchronization)
+5. [Week 3: LittleFS and MQTT](#-week-3-littlefs-and-mqtt)
+6. [Repository Structure](#-repository-structure)
+7. [How to Run](#-how-to-run)
+8. [What I Learned](#-what-i-learned)
 
 ---
 
-# 🎯 02 | PROJECT OBJECTIVES
+## 🎯 Project Overview
 
-- Understand real-time operating systems.
-- Implement multitasking using FreeRTOS.
-- Create and manage multiple independent tasks.
-- Understand task priorities and scheduling.
-- Implement mutex-based synchronization.
-- Use binary semaphores for event handling.
-- Implement inter-task communication using queues.
-- Understand race conditions and shared resource conflicts.
-- Monitor real-time sensor data.
+An ESP32 firmware project that grows over three weeks into a small but complete IoT sensor node.
+
+| Week | Focus | Result |
+|:----:|-------|--------|
+| 1 | Tasks, priorities, timing measurement | 4 tasks, jitter measured in microseconds |
+| 2 | Queue, mutex, semaphore | Safe data sharing, plus a demo of what breaks without a mutex |
+| 3 | LittleFS logging and MQTT | Rotating log, cloud publishing, auto-reconnect, offline buffer |
 
 ---
 
-# 🛠️ 03 | HARDWARE COMPONENTS
+## 🔌 Hardware and Wiring
 
-| Component | Function |
-|:---|:---|
-| ESP32 Development Board | Main processing unit |
-| MPU6050 Sensor | Accelerometer and temperature readings |
-| LED | System heartbeat indication |
-| Push Button | External interrupt input |
-| Jumper Wires | Circuit connections |
-
-# 💻 SOFTWARE & TECHNOLOGIES
-
-| Technology | Purpose |
-|:---|:---|
-| Embedded C/C++ | Programming |
-| FreeRTOS | Real-time task management |
-| Arduino Framework | ESP32 development |
-| I2C | Sensor communication |
-| Wokwi | Online hardware simulation |
+| Component | ESP32 Pin | Note |
+|-----------|-----------|------|
+| MPU6050 VCC | 3V3 | Power |
+| MPU6050 GND | GND | Ground |
+| MPU6050 SDA | GPIO 21 | I2C data |
+| MPU6050 SCL | GPIO 22 | I2C clock |
+| Push button (pin 1.l) | GPIO 4 | `INPUT_PULLUP`, interrupt on FALLING |
+| Push button (pin 2.r) | GND | Other side of the switch |
+| LED anode (via 220 Ω) | GPIO 2 | Heartbeat LED |
+| LED cathode | GND | Ground |
 
 ---
 
-# ⚙️ 04 | SYSTEM ARCHITECTURE
+# ⏱️ Week 1: Tasks and Timing
 
-The ESP32 executes five independent FreeRTOS tasks.
+Four FreeRTOS tasks with different priorities. No `delay()` is used anywhere. Each task measures its own real period with `micros()` timestamps.
 
-<div align="center">
+## 🧵 Tasks
 
-<img src="https://img.shields.io/badge/ESP32-MAIN_CONTROLLER-007ACC?style=for-the-badge"/>
+| Task | Priority | Period | Delay Method | Responsibility |
+|------|:--------:|:------:|--------------|----------------|
+| 🔘 `ButtonTask` | **4** | Event-driven | Semaphore wait | Handles the press signalled by the ISR |
+| 📡 `SensorTask` | **3** | 100 ms | `vTaskDelayUntil` | Reads MPU6050 X, Y, Z |
+| 💓 `HeartbeatTask` | **2** | 500 ms | `vTaskDelayUntil` | Toggles the LED |
+| 🖥️ `ReportTask` | **1** | 1000 ms | `vTaskDelayUntil` | Prints timing statistics |
 
-<br><br>
+> **Why this order?** User input must feel instant, so the button is highest. Sampling must stay regular, so the sensor is next. Serial printing is slow and can wait, so reporting is lowest.
 
-<table>
-<tr>
-<td align="center"><b>🔘 BUTTON TASK</b><br>Priority 4<br>Interrupt Handling</td>
-<td align="center"><b>📡 SENSOR TASK</b><br>Priority 3<br>Accelerometer Data</td>
-<td align="center"><b>🌡️ TEMP TASK</b><br>Priority 3<br>Temperature Reading</td>
-</tr>
-<tr>
-<td align="center"><b>💡 HEARTBEAT TASK</b><br>Priority 2<br>LED Control</td>
-<td align="center"><b>📊 REPORT TASK</b><br>Priority 1<br>Serial Reporting</td>
-<td align="center"><b>🔄 FREERTOS</b><br>Task Scheduling<br>Synchronization</td>
-</tr>
-</table>
+## 📊 Task Diagram
 
-<br>
+```mermaid
+flowchart TD
+    BTN(["🔘 Push Button<br/>GPIO 4"]) -->|"FALLING edge"| ISR["buttonISR()<br/>xSemaphoreGiveFromISR"]
+    ISR -->|"binary semaphore"| B["ButtonTask<br/>Priority 4"]
+    B -->|"press count"| U[/"🖥️ Serial Monitor"/]
 
-<img src="https://img.shields.io/badge/COMMUNICATION-QUEUE%20%7C%20SEMAPHORE%20%7C%20MUTEX-success?style=for-the-badge"/>
+    MPU[("📡 MPU6050<br/>I2C 21/22")] -->|"read accel"| S["SensorTask<br/>Priority 3 | 100 ms"]
+    S -->|"write (mutex)"| D[("🗄️ Shared Data")]
 
-</div>
+    H["HeartbeatTask<br/>Priority 2 | 500 ms"] -->|"toggle"| L(("💡 LED GPIO 2"))
+    H -->|"timestamps (mutex)"| D
 
----
+    D -->|"read (mutex)"| R["ReportTask<br/>Priority 1 | 1000 ms"]
+    R -->|"CSV timing log"| U
 
-# 🔄 05 | FREERTOS TASK IMPLEMENTATION
+    style B fill:#e74c3c,color:#fff
+    style S fill:#e67e22,color:#fff
+    style H fill:#f1c40f,color:#000
+    style R fill:#2ecc71,color:#fff
+```
 
-### 1. BUTTON TASK
+## 📈 Timing Results (about 53 s of runtime)
 
-**Priority: 4 | Stack: 3072 bytes**
+Period = `now_us - last_us`, measured every cycle.
 
-- Detects push-button events.
-- Receives notifications through a binary semaphore.
-- Implements a 50 ms debounce delay.
-- Maintains a button press counter.
-- Reports button events through the Serial Monitor.
+| Task | Target | Average | Min | Max | Jitter (max − min) |
+|------|-------:|--------:|----:|----:|-------------------:|
+| 📡 Sensor | 100,000 µs | 99,999 µs | 99,940 µs | 100,006 µs | **66 µs** |
+| 💓 Heartbeat | 500,000 µs | 499,994 µs | 499,446 µs | 500,000 µs | **554 µs** |
+| 🖥️ Report | 1,000,000 µs | 999,999 µs | 999,965 µs | 1,000,000 µs | **35 µs** |
 
-### 2. SENSOR TASK
+**Findings**
+- 🎯 Every task holds its target period to better than **0.01 %** on average.
+- 📉 Worst-case jitter is about **0.1 %**, so `vTaskDelayUntil()` keeps the schedule steady with no drift.
+- 🧭 The accelerometer reads `0, 0, 16384`, which is 1 g on the Z axis (sensor lying flat).
 
-**Priority: 3 | Stack: 4096 bytes**
+**Log format (CSV):** `time_ms,task,target_us,last_us,min_us,avg_us,max_us`
 
-- Reads accelerometer data from the MPU6050.
-- Collects X-axis, Y-axis, and Z-axis readings.
-- Packages sensor readings into a structured message.
-- Sends the message to the sensor queue.
-- Executes periodically every 100 ms.
+```
+1527,Sensor,100000,100000,99940,99993,100004
+1527,Heartbeat,500000,500000,499446,499723,500000
+1528,Report,1000000,999965,999965,999965,999965
+```
 
-### 3. TEMPERATURE TASK
+![Week 1 serial output](sensor/logs/serial_output.png)
 
-**Priority: 3 | Stack: 3072 bytes**
-
-- Reads temperature data from the MPU6050.
-- Converts raw sensor values into Celsius.
-- Updates the shared temperature variable.
-- Executes periodically every 100 ms.
-
-### 4. HEARTBEAT TASK
-
-**Priority: 2 | Stack: 3072 bytes**
-
-- Controls the LED connected to GPIO 2.
-- Toggles the LED to indicate system activity.
-- Reports heartbeat information through the Serial Monitor.
-- Executes periodically every 500 ms.
-
-### 5. REPORT TASK
-
-**Priority: 1 | Stack: 4096 bytes**
-
-- Receives sensor messages from the FreeRTOS queue.
-- Displays accelerometer readings.
-- Displays temperature information.
-- Prints timestamped sensor information through the Serial Monitor.
+📄 Files: [`main.cpp`](sensor/src/main.cpp) · [`timing_log.txt`](sensor/logs/timing_log.txt)
 
 ---
 
-# 🔐 06 | SYNCHRONIZATION MECHANISMS
+# 🔐 Week 2: Synchronization
 
-The project demonstrates three important FreeRTOS synchronization and communication mechanisms.
+Adds a **queue**, **mutexes** and an **ISR-signalled semaphore**, and shows what breaks when the mutex is removed.
 
-## 🔒 A. MUTEX
+## 🧵 Tasks
 
-Two mutexes are implemented in the project.
+| Task | Priority | Period | Role |
+|------|:--------:|:------:|------|
+| 🔘 ButtonTask | 4 | Event-driven | Waits on a semaphore given by the button ISR |
+| 📡 SensorTask | 3 | 100 ms | Reads MPU6050 (I2C) and sends data to the queue |
+| 🌡️ TempTask | 3 | 100 ms | Reads MPU6050 temperature (I2C) |
+| 💓 HeartbeatTask | 2 | 500 ms | Toggles LED and prints a heartbeat line |
+| 🖥️ ReportTask | 1 | Event-driven | Receives from the queue and prints to Serial |
 
-**1. I2C Mutex**
-- Protects the I2C communication bus.
-- Prevents simultaneous conflicting sensor access.
+## 📊 Architecture
 
-**2. Serial Mutex**
-- Protects Serial Monitor output.
-- Prevents multiple tasks from mixing their output.
+```mermaid
+flowchart TD
+    BTN(["Button GPIO 4"]) -->|"FALLING interrupt"| ISR["buttonISR()"]
+    ISR -->|"xSemaphoreGiveFromISR"| SEM{{"Binary Semaphore"}}
+    SEM --> B["ButtonTask"]
+    B -->|"serialMutex"| SER[/"Serial Monitor"/]
 
-## ⚡ B. BINARY SEMAPHORE
+    S["SensorTask"] -->|"i2cMutex"| I2C[("MPU6050 I2C")]
+    T["TempTask"] -->|"i2cMutex"| I2C
+    S -->|"xQueueSend"| Q[["sensorQueue (10 items)"]]
+    Q -->|"xQueueReceive"| R["ReportTask"]
+    R -->|"serialMutex"| SER
+    H["HeartbeatTask"] -->|"serialMutex"| SER
+```
 
-A binary semaphore is used for button interrupt handling.
+## 🔑 Synchronization Primitives
 
-Working process:
+| Primitive | Used for | Problem it solves |
+|-----------|----------|-------------------|
+| **Queue** (`sensorQueue`) | Sensor to Report data | Safe transfer between tasks running at different rates. Data is copied, up to 10 readings are buffered, and the reporter sleeps until data arrives. |
+| **Mutex** (`i2cMutex`, `serialMutex`) | I2C bus and Serial | One task at a time on a shared resource. Priority inheritance reduces priority inversion. |
+| **Binary semaphore** (`btnSem`) | Button ISR to task | Keeps the ISR tiny. It only gives the semaphore, and the task does the real work. |
 
-1. The push button generates an interrupt.
-2. The interrupt service routine gives the binary semaphore.
-3. The Button Task receives the semaphore.
-4. The task performs debouncing.
-5. The button counter is incremented.
-6. The event is printed in the Serial Monitor.
+## 💥 What Goes Wrong Without the Mutex
 
-## 📬 C. QUEUE
+A switch on the first line of the code, `#define USE_MUTEX 1` (on) or `0` (off), turns the lock macros on or off.
 
-A FreeRTOS queue transfers sensor information from the Sensor Task to the Report Task.
-
-**Queue configuration:**
-- Queue capacity: 10 messages.
-- Message type: `SensorMsg`.
-- Communication: Sensor Task → Report Task.
-
-If the queue is full, the project increments the dropped-message counter.
-
----
-
-# 🧪 07 | MUTEX ON/OFF EXPERIMENT
-
-One of the most important features of this project is the ability to compare synchronized and unsynchronized resource access.
-
-The source code contains the following configuration:
-
-<pre><code>#define USE_MUTEX 1</code></pre>
-
-## 🟢 MUTEX ENABLED
-
-<pre><code>#define USE_MUTEX 1</code></pre>
-
-When enabled:
-
-- Mutex protection is active.
-- I2C access is protected.
-- Serial output is synchronized.
-- Shared resources are accessed in a controlled manner.
-
-## 🔴 MUTEX DISABLED
-
-<pre><code>#define USE_MUTEX 0</code></pre>
-
-When disabled:
-
-- Mutex protection is bypassed.
-- Tasks can attempt to access shared resources without mutex synchronization.
-- Conflicting operations can demonstrate the risks of race conditions.
-
-**This experiment illustrates why synchronization is essential in real-time embedded systems.**
-
----
-
-# 📊 08 | TASK CONFIGURATION
-
-| Task | Priority | Stack Size | Execution |
-|:---|:---:|:---:|:---|
-| Button Task | 4 | 3072 | Event-driven |
-| Sensor Task | 3 | 4096 | 100 ms |
-| Temperature Task | 3 | 3072 | 100 ms |
-| Heartbeat Task | 2 | 3072 | 500 ms |
-| Report Task | 1 | 4096 | Queue-driven |
-
-### Additional Configuration
-
-| Parameter | Value |
-|:---|:---|
-| Microcontroller | ESP32 |
-| Serial Baud Rate | 115200 |
-| I2C Address | 0x68 |
-| LED GPIO | 2 |
-| Button GPIO | 4 |
-| Queue Length | 10 |
-| Sensor Interface | I2C |
-
----
-
-# 📟 09 | SERIAL MONITOR OUTPUT
-
-The Serial Monitor displays real-time information generated by the different tasks.
-
-### Example Output
-
-<pre><code>=== MUTEX ON ===
-
+### ✅ Mutex ON (correct)
+```
 [HEARTBEAT] value=1
-[REPORT] t=100 ax=... ay=... az=... temp=...
-[REPORT] t=200 ax=... ay=... az=... temp=...
-[BUTTON] value=1
-[HEARTBEAT] value=2
-[REPORT] t=300 ax=... ay=... az=... temp=...
-[REPORT] t=400 ax=... ay=... az=... temp=...
-</code></pre>
+[REPORT] t=529 ax=0 ay=0 az=16384 temp=0.0
+```
+![Mutex ON](sensor/week2/mutex_on.png)
 
-*Note: The actual sensor readings and timestamps depend on the simulation.*
+### ❌ Mutex OFF (broken)
+```
+[HEARTBEAT[REPORT] t=529] value= ax=01
+ ay=0 az=16384 temp=0.0
+```
+`HeartbeatTask` and `ReportTask` print at the same time, so their characters interleave. The heartbeat line is corrupted and the report is split across two lines.
+
+![Mutex OFF](sensor/week2/mutex_off.jpg)
+
+### 🧠 Why it happens
+`Serial.print` is called several times per line. Without a mutex, the scheduler can switch tasks between two prints, so another task writes in the middle of the line. This is a **race condition** on a shared resource. The same problem applies to the I2C bus, where interleaved transactions can return wrong sensor data.
+
+📄 Files: [`main.cpp`](sensor/week2/main.cpp) · [`log_mutex_on.txt`](sensor/week2/log_mutex_on.txt) · [`log_mutex_off.txt`](sensor/week2/log_mutex_off.txt)
 
 ---
 
-# ▶️ 10 | RUN THE LIVE SIMULATION
+# 📡 Week 3: LittleFS and MQTT
+
+The hub now logs readings to flash with timestamps, rotates the log file, and publishes every reading to an MQTT broker from its own task. Wi-Fi and MQTT reconnect automatically, and readings are buffered while offline.
+
+## 🧵 Tasks
+
+| Task | Priority | Period | Role |
+|------|:--------:|:------:|------|
+| 🔘 ButtonTask | 4 | Event-driven | Toggles a simulated network outage (for testing) |
+| 📡 SensorTask | 3 | 1 s | Reads MPU6050 and sends each reading to two queues |
+| 💾 LoggerTask | 2 | Event-driven | Appends readings to LittleFS and rotates the file |
+| 🌐 MqttTask | 2 | 200 ms loop | Wi-Fi and MQTT reconnect, offline buffer, publishing |
+| 💓 HeartbeatTask | 1 | 500 ms | Toggles the LED |
+
+## 📊 Architecture
+
+```mermaid
+flowchart TD
+    S["SensorTask<br/>1 reading/s"] -->|"logQ"| L["LoggerTask"]
+    S -->|"mqttQ (buffer, 60 items)"| M["MqttTask"]
+    L -->|"append CSV"| F[("LittleFS<br/>/log.csv")]
+    F -->|"over 2048 bytes: rotate"| O[("/log_old.csv")]
+    M -->|"Wi-Fi + MQTT"| B(["HiveMQ Broker"])
+    B -->|"subscribe"| C[/"MQTTX Client"/]
+    BTN(["Button"]) -->|"ISR + semaphore"| BT["ButtonTask"]
+    BT -->|"forceOffline flag"| M
+```
+
+## 💾 LittleFS Logging with Rotation
+
+- Each reading is appended to `/log.csv` as `epoch,ms,seq,ax,ay,az,temp`.
+- When the file passes **2048 bytes**, `/log.csv` is renamed to `/log_old.csv` and a new file starts.
+- The limit is small on purpose, so rotation is easy to see.
+- On the very first run LittleFS reports a mount error. This is normal: the flash was blank, so `LittleFS.begin(true)` formats it and mounts it.
+
+```
+[LOG] seq=62 written, file=2081 bytes
+[LOG] *** ROTATED #1: /log.csv -> /log_old.csv ***
+[LOG] seq=63 written, file=0 bytes
+```
+
+## 🌐 MQTT Publishing
+
+- The MQTT task is separate from sensing and logging, so a slow network cannot block them.
+- Broker: `broker.hivemq.com:1883`
+- Data topic: `sensorhub/sensorhub_pons2007/readings`
+- Status topic: `sensorhub/sensorhub_pons2007/status` (Last Will: `offline`, then `online`)
+- Payload (JSON):
+
+```json
+{"seq":16,"ms":16534,"epoch":1797767842,"ax":0,"ay":0,"az":16384,"temp":24.0}
+```
+
+## 🔁 Automatic Reconnect and Offline Buffer
+
+- Wi-Fi is retried every 8 s. MQTT is retried every 3 s.
+- While offline, readings stay in a queue (60 items). If it fills, the oldest reading is dropped.
+- After reconnecting, the buffer is sent oldest first, so no `seq` numbers are missing.
+- Tested two ways: with the circuit button (simulated outage) and by pausing and resuming the simulation.
+
+```
+[BUTTON] simulated network OFFLINE
+[NET] now OFFLINE, buffered=1
+[BUTTON] simulated network ONLINE
+[MQTT] connected
+[NET] now ONLINE, buffered=2
+[MQTT] published seq=8 (left in buffer=1)
+[MQTT] published seq=9 (left in buffer=0)
+```
+
+## 📸 Data Arriving in the MQTT Client
+
+MQTTX connected to `broker.hivemq.com` and subscribed to `sensorhub/sensorhub_pons2007/#`:
+
+![MQTTX received data](sensor/week3/mqtt_received.png)
+
+Serial monitor showing the file rotation:
+
+![Serial log with rotation](sensor/week3/serial_log.png)
+
+📄 Files: [`main.cpp`](sensor/week3/main.cpp) · [`serial_log.txt`](sensor/week3/serial_log.txt)
+
+## ✅ Week 3 Checklist
+
+| Requirement | Done | Evidence |
+|-------------|:----:|----------|
+| Log to LittleFS with timestamp and rotation | ✅ | `ROTATED #1` line |
+| MQTT publish from its own task | ✅ | `MqttTask`, MQTTX screenshot |
+| Auto reconnect and offline buffer | ✅ | `OFFLINE`, then `published seq=8, 9` |
+| Data shown in an MQTT client | ✅ | `mqtt_received.png` |
+
+---
+
+## 📁 Repository Structure
+
+```
+repository/
+├── README.md
+└── sensor/
+    ├── src/
+    │   └── main.cpp              # Week 1 firmware
+    ├── logs/
+    │   ├── timing_log.txt        # Week 1 timing log
+    │   └── serial_output.png     # Week 1 screenshot
+    ├── week2/
+    │   ├── main.cpp              # Week 2 firmware
+    │   ├── log_mutex_on.txt
+    │   ├── log_mutex_off.txt
+    │   ├── mutex_on.png
+    │   └── mutex_off.jpg
+    └── week3/
+        ├── main.cpp              # Week 3 firmware
+        ├── serial_log.txt
+        ├── serial_log.png
+        └── mqtt_received.png
+```
+
+---
+
+## 🚀 How to Run
+
+1. Open the [Wokwi simulation](https://wokwi.com/projects/483843474338632705) (runs the Week 3 firmware).
+2. Click the green **Play** button and watch the **Serial Monitor**.
+3. Open [mqttx.app/web-client](https://mqttx.app/web-client) and connect to `broker.hivemq.com`, port `8884`, path `/mqtt`, SSL on.
+4. Subscribe to `sensorhub/sensorhub_pons2007/#` to see the readings arrive.
+5. Click the circuit's green button to simulate a network outage, then click again to watch the buffered readings arrive in order.
+
+To run an earlier week, paste that week's `main.cpp` into the Wokwi `sketch.ino`.
+To run on real hardware, build the firmware with the Arduino-ESP32 core and use the wiring table above.
+
+---
+
+## 🧠 What I Learned
+
+- 🔹 Preemptive, priority-based scheduling, and measuring jitter with real data
+- 🔹 Why `vTaskDelayUntil()` prevents drift compared with `vTaskDelay()`
+- 🔹 Passing data safely with queues, and protecting shared buses with mutexes
+- 🔹 Keeping an ISR tiny and moving the work into a task
+- 🔹 Reproducing a race condition, then fixing it with a mutex
+- 🔹 Rotating logs on flash with LittleFS
+- 🔹 Building a resilient MQTT client with auto-reconnect, Last Will and an offline buffer
+
+---
 
 <div align="center">
 
-## EXPERIENCE THE PROJECT IN ACTION
+### 🛠️ Built With
 
-Explore the complete ESP32 implementation directly in the Wokwi simulator.
+ESP32 · FreeRTOS · Arduino-ESP32 · LittleFS · PubSubClient · HiveMQ · MQTTX · Wokwi · Git and GitHub
 
-<br>
-
-<a href="https://wokwi.com/projects/483843474338632705">
-<img src="https://img.shields.io/badge/🚀_LAUNCH_WOKWI_SIMULATION-00D4FF?style=for-the-badge&logo=wokwi&logoColor=black"/>
-</a>
-
-<br><br>
-
-### 🔗 DIRECT PROJECT LINK
-
-<a href="https://wokwi.com/projects/483843474338632705">
-https://wokwi.com/projects/483843474338632705
-</a>
-
-</div>
-
-### Steps to Run
-
-1. Open the Wokwi project using the link above.
-2. Start the simulation.
-3. Open the Serial Monitor.
-4. Observe the sensor readings and heartbeat messages.
-5. Press the push button to generate an interrupt event.
-6. Observe the button counter.
-7. Change `USE_MUTEX` from `1` to `0` to experiment with mutex protection disabled.
-8. Restart the simulation to observe the difference.
-
----
-
-# 🌍 11 | REAL-WORLD APPLICATIONS
-
-The concepts demonstrated in this project are applicable to:
-
-- Industrial automation systems.
-- Real-time monitoring systems.
-- IoT-based sensor networks.
-- Smart home applications.
-- Robotics and embedded control.
-- Multi-sensor data acquisition.
-- Real-time event monitoring.
-
----
-
-# 🧠 12 | KEY LEARNINGS
-
-Through this project, the following concepts are explored:
-
-- FreeRTOS task creation and scheduling.
-- Task priorities and periodic execution.
-- Inter-task communication.
-- Mutex-based resource protection.
-- Binary semaphore synchronization.
-- Interrupt service routines.
-- I2C communication.
-- Shared resource management.
-- Race conditions.
-- Real-time sensor monitoring.
-
----
-
-# 🏆 13 | PROJECT CONCLUSION
-
-The ESP32 Multitasking Sensor Hub demonstrates the practical implementation of real-time multitasking using FreeRTOS.
-
-By integrating sensor acquisition, temperature monitoring, interrupt handling, LED control, and serial reporting, the project illustrates how multiple independent tasks can operate within a single embedded system.
-
-The implementation of mutexes, binary semaphores, and queues demonstrates the importance of synchronization and communication in real-time applications.
-
-The mutex ON/OFF experiment further highlights the importance of protecting shared resources and preventing conflicting operations.
-
-**This project provides practical experience in RTOS concepts and forms a foundation for developing advanced real-time embedded and IoT applications.**
-
----
-
-<div align="center">
-
-# ⚡ BUILT WITH ESP32 & FREERTOS
-
-### MULTITASKING • SYNCHRONIZATION • REAL-TIME PROCESSING
-
-<br>
-
-<a href="https://wokwi.com/projects/483843474338632705">
-<img src="https://img.shields.io/badge/EXPLORE_THE_LIVE_PROJECT-00D4FF?style=for-the-badge&logo=wokwi&logoColor=black"/>
-</a>
-
-<br><br>
-
-**THANK YOU FOR VISITING!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=150&section=footer" width="100%"/>
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer)
 
 </div>
