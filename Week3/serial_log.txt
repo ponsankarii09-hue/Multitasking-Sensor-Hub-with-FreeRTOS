@@ -1,0 +1,156 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+E (724) esp_core_dump_flash: No core dump partition found!
+E (724) esp_core_dump_flash: No core dump partition found!
+E (30) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:1383:error: Corrupted dir pair at {0x0, 0x1}
+
+E (31) esp_littlefs: mount failed,  (-84)
+E (34) esp_littlefs: Failed to initialize LittleFS
+[LOG] LittleFS mounted
+Data topic  : sensorhub/sensorhub_pons2007/readings
+Status topic: sensorhub/sensorhub_pons2007/status
+[LOG] seq=1 written, file=0 bytes
+[WIFI] connecting to Wokwi-GUEST ...
+[LOG] seq=2 written, file=24 bytes
+[LOG] seq=3 written, file=48 bytes
+[WIFI] connected, IP=10.10.0.2
+[MQTT] connecting to broker.hivemq.com ...
+[LOG] seq=4 written, file=72 bytes
+[MQTT] connected
+[NET] now ONLINE, buffered=4
+[MQTT] published seq=1 (left in buffer=3)
+[MQTT] published seq=2 (left in buffer=2)
+[MQTT] published seq=3 (left in buffer=1)
+[MQTT] published seq=4 (left in buffer=0)
+[LOG] seq=5 written, file=96 bytes
+[MQTT] published seq=5 (left in buffer=0)
+[MQTT] published seq=6 (left in buffer=0)
+[LOG] seq=6 written, file=129 bytes
+[MQTT] published seq=7 (left in buffer=0)
+[LOG] seq=7 written, file=162 bytes
+[MQTT] published seq=8 (left in buffer=0)
+[LOG] seq=8 written, file=195 bytes
+[MQTT] published seq=9 (left in buffer=0)
+[LOG] seq=9 written, file=228 bytes
+[LOG] seq=10 written, file=261 bytes
+[MQTT] published seq=10 (left in buffer=0)
+[MQTT] published seq=11 (left in buffer=0)
+[LOG] seq=11 written, file=296 bytes
+[MQTT] published seq=12 (left in buffer=0)
+[LOG] seq=12 written, file=331 bytes
+[MQTT] published seq=13 (left in buffer=0)
+[LOG] seq=13 written, file=366 bytes
+[MQTT] published seq=14 (left in buffer=0)
+[LOG] seq=14 written, file=401 bytes
+[LOG] seq=15 written, file=436 bytes
+[MQTT] published seq=15 (left in buffer=0)
+[LOG] seq=16 written, file=471 bytes
+[MQTT] published seq=16 (left in buffer=0)
+[MQTT] published seq=17 (left in buffer=0)
+[LOG] seq=17 written, file=506 bytes
+[MQTT] published seq=18 (left in buffer=0)
+[LOG] seq=18 written, file=541 bytes
+[LOG] seq=19 written, file=576 bytes
+[MQTT] published seq=19 (left in buffer=0)
+[LOG] seq=20 written, file=611 bytes
+[MQTT] published seq=20 (left in buffer=0)
+[LOG] seq=21 written, file=646 bytes
+[MQTT] published seq=21 (left in buffer=0)
+[LOG] seq=22 written, file=681 bytes
+[MQTT] published seq=22 (left in buffer=0)
+[LOG] seq=23 written, file=716 bytes
+[MQTT] published seq=23 (left in buffer=0)
+[LOG] seq=24 written, file=751 bytes
+[MQTT] published seq=24 (left in buffer=0)
+[LOG] seq=25 written, file=786 bytes
+[MQTT] published seq=25 (left in buffer=0)
+[LOG] seq=26 written, file=821 bytes
+[MQTT] published seq=26 (left in buffer=0)
+[LOG] seq=27 written, file=856 bytes
+[MQTT] published seq=27 (left in buffer=0)
+[LOG] seq=28 written, file=891 bytes
+[MQTT] published seq=28 (left in buffer=0)
+[LOG] seq=29 written, file=926 bytes
+[MQTT] published seq=29 (left in buffer=0)
+[LOG] seq=30 written, file=961 bytes
+[MQTT] published seq=30 (left in buffer=0)
+[MQTT] published seq=31 (left in buffer=0)
+[LOG] seq=31 written, file=996 bytes
+[MQTT] published seq=32 (left in buffer=0)
+[LOG] seq=32 written, file=1031 bytes
+[MQTT] published seq=33 (left in buffer=0)
+[LOG] seq=33 written, file=1066 bytes
+[MQTT] published seq=34 (left in buffer=0)
+[LOG] seq=34 written, file=1101 bytes
+[MQTT] published seq=35 (left in buffer=0)
+[LOG] seq=35 written, file=1136 bytes
+[LOG] seq=36 written, file=1171 bytes
+[MQTT] published seq=36 (left in buffer=0)
+[LOG] seq=37 written, file=1206 bytes
+[MQTT] published seq=37 (left in buffer=0)
+[LOG] seq=38 written, file=1241 bytes
+[MQTT] published seq=38 (left in buffer=0)
+[LOG] seq=39 written, file=1276 bytes
+[MQTT] published seq=39 (left in buffer=0)
+[LOG] seq=40 written, file=1311 bytes
+[MQTT] published seq=40 (left in buffer=0)
+[LOG] seq=41 written, file=1346 bytes
+[MQTT] published seq=41 (left in buffer=0)
+[LOG] seq=42 written, file=1381 bytes
+[MQTT] published seq=42 (left in buffer=0)
+[LOG] seq=43 written, file=1416 bytes
+[MQTT] published seq=43 (left in buffer=0)
+[LOG] seq=44 written, file=1451 bytes
+[MQTT] published seq=44 (left in buffer=0)
+[LOG] seq=45 written, file=1486 bytes
+[MQTT] published seq=45 (left in buffer=0)
+[LOG] seq=46 written, file=1521 bytes
+[MQTT] published seq=46 (left in buffer=0)
+[LOG] seq=47 written, file=1556 bytes
+[MQTT] published seq=47 (left in buffer=0)
+[LOG] seq=48 written, file=1591 bytes
+[MQTT] published seq=48 (left in buffer=0)
+[LOG] seq=49 written, file=1626 bytes
+[MQTT] published seq=49 (left in buffer=0)
+[MQTT] published seq=50 (left in buffer=0)
+[LOG] seq=50 written, file=1661 bytes
+[LOG] seq=51 written, file=1696 bytes
+[MQTT] published seq=51 (left in buffer=0)
+[LOG] seq=52 written, file=1731 bytes
+[MQTT] published seq=52 (left in buffer=0)
+[LOG] seq=53 written, file=1766 bytes
+[MQTT] published seq=53 (left in buffer=0)
+[MQTT] published seq=54 (left in buffer=0)
+[LOG] seq=54 written, file=1801 bytes
+[MQTT] published seq=55 (left in buffer=0)
+[LOG] seq=55 written, file=1836 bytes
+[MQTT] published seq=56 (left in buffer=0)
+[LOG] seq=56 written, file=1871 bytes
+[MQTT] published seq=57 (left in buffer=0)
+[LOG] seq=57 written, file=1906 bytes
+[MQTT] published seq=58 (left in buffer=0)
+[LOG] seq=58 written, file=1941 bytes
+[MQTT] published seq=59 (left in buffer=0)
+[LOG] seq=59 written, file=1976 bytes
+[MQTT] published seq=60 (left in buffer=0)
+[LOG] seq=60 written, file=2011 bytes
+[MQTT] published seq=61 (left in buffer=0)
+[LOG] seq=61 written, file=2046 bytes
+[MQTT] published seq=62 (left in buffer=0)
+[LOG] seq=62 written, file=2081 bytes
+[LOG] *** ROTATED #1: /log.csv -> /log_old.csv ***
+[LOG] seq=63 written, file=0 bytes
+[MQTT] published seq=63 (left in buffer=0)
+[LOG] seq=64 written, file=35 bytes
+[MQTT] published seq=64 (left in buffer=0)
+[MQTT] published seq=65 (left in buffer=0)
+[LOG] seq=65 written, file=70 bytes
