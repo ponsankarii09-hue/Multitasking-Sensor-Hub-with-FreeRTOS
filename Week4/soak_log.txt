@@ -1,0 +1,960 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+E (771) esp_core_dump_flash: No core dump partition found!
+E (772) esp_core_dump_flash: No core dump partition found!
+E (37) esp_littlefs: ../managed_components/joltwallet__littlefs/src/littlefs/lfs.c:1383:error: Corrupted dir pair at {0x0, 0x1}
+
+E (39) esp_littlefs: mount failed,  (-84)
+E (42) esp_littlefs: Failed to initialize LittleFS
+[LOG] LittleFS mounted
+[WIFI] connecting (status=254) ...
+[WIFI] connecting (status=0) ...
+[STATS] up=16s produced=16 published=0 droppedLog=0 droppedMqtt=0 wifiConn=0 mqttConn=0 wdtRecov=0 rotations=0 heapFree=204924 heapMin=199576
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3548 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1720 bytes
+  stack Button     min free = 2556 bytes
+  stack Watchdog   min free = 2560 bytes
+  stack Stats      min free = 1208 bytes
+[WIFI] connecting (status=0) ...
+[BUTTON] hang requested for SensorTask
+[BUTTON] hang requested for SensorTask
+[HANG] SensorTask stops responding (simulated)
+[WIFI] connecting (status=0) ...
+[WDT] Sensor stalled for 5006 ms -> restarting (recovery #1)
+[WDT] Sensor restarted OK
+[WIFI] connecting (status=0) ...
+[WIFI] connected
+[MQTT] connected (total connects=1)
+[MQTT] connected (total connects=2)
+[LOG] ROTATED #1
+[STATS] up=76s produced=71 published=71 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=2 wdtRecov=1 rotations=1 heapFree=196216 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1144 bytes
+[LOG] ROTATED #2
+[MQTT] connected (total connects=3)
+[STATS] up=136s produced=131 published=130 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=3 wdtRecov=1 rotations=2 heapFree=201572 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1144 bytes
+[MQTT] connected (total connects=4)
+[LOG] ROTATED #3
+[STATS] up=196s produced=191 published=191 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=3 heapFree=200600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1144 bytes
+[LOG] ROTATED #4
+[STATS] up=256s produced=251 published=251 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=4 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #5
+[STATS] up=316s produced=311 published=311 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=5 heapFree=201608 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #6
+[STATS] up=376s produced=371 published=371 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=6 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #7
+[STATS] up=436s produced=431 published=431 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=7 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #8
+[STATS] up=496s produced=491 published=491 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=8 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #9
+[STATS] up=556s produced=551 published=551 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=1 rotations=9 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #10
+[HANG] SensorTask stops responding (simulated)
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #2)
+[WDT] Sensor restarted OK
+[STATS] up=617s produced=605 published=605 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=10 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #11
+[STATS] up=677s produced=665 published=665 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=11 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #12
+[STATS] up=737s produced=725 published=725 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=12 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #13
+[STATS] up=797s produced=785 published=785 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=13 heapFree=201600 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #14
+[STATS] up=857s produced=845 published=845 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=14 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #15
+[STATS] up=917s produced=905 published=905 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=15 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #16
+[STATS] up=977s produced=965 published=965 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=16 heapFree=201608 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #17
+[STATS] up=1037s produced=1025 published=1025 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=17 heapFree=203244 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #18
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1097s produced=1085 published=1056 droppedLog=0 droppedMqtt=0 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=18 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[LOG] ROTATED #19
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #20
+[STATS] up=1157s produced=1145 published=1056 droppedLog=0 droppedMqtt=29 wifiConn=1 mqttConn=4 wdtRecov=2 rotations=20 heapFree=200012 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[HANG] SensorTask stops responding (simulated)
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #3)
+[WDT] Sensor restarted OK
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #21
+[STATS] up=1217s produced=1199 published=1056 droppedLog=0 droppedMqtt=83 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=21 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #22
+[MQTT] failed rc=-2
+[STATS] up=1277s produced=1259 published=1056 droppedLog=0 droppedMqtt=143 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=22 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #23
+[MQTT] failed rc=-2
+[STATS] up=1337s produced=1319 published=1056 droppedLog=0 droppedMqtt=203 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=23 heapFree=199668 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #24
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1397s produced=1379 published=1056 droppedLog=0 droppedMqtt=263 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=24 heapFree=199668 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #25
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1457s produced=1439 published=1056 droppedLog=0 droppedMqtt=323 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=25 heapFree=199496 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #26
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1517s produced=1499 published=1056 droppedLog=0 droppedMqtt=383 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=26 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #27
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1577s produced=1559 published=1056 droppedLog=0 droppedMqtt=443 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=27 heapFree=199684 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #28
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1637s produced=1619 published=1056 droppedLog=0 droppedMqtt=503 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=28 heapFree=199512 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #29
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1697s produced=1679 published=1056 droppedLog=0 droppedMqtt=563 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=29 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[LOG] ROTATED #30
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #31
+[STATS] up=1757s produced=1739 published=1056 droppedLog=0 droppedMqtt=623 wifiConn=1 mqttConn=4 wdtRecov=3 rotations=31 heapFree=199684 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3344 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[HANG] SensorTask stops responding (simulated)
+[MQTT] failed rc=-2
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #4)
+[WDT] Sensor restarted OK
+[MQTT] failed rc=-2
+[LOG] ROTATED #32
+[STATS] up=1817s produced=1794 published=1056 droppedLog=0 droppedMqtt=678 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=32 heapFree=198844 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #33
+[MQTT] failed rc=-2
+[STATS] up=1877s produced=1854 published=1056 droppedLog=0 droppedMqtt=738 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=33 heapFree=194660 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #34
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1937s produced=1914 published=1056 droppedLog=0 droppedMqtt=798 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=34 heapFree=194312 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #35
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=1997s produced=1974 published=1056 droppedLog=0 droppedMqtt=858 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=35 heapFree=199512 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #36
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2057s produced=2034 published=1056 droppedLog=0 droppedMqtt=918 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=36 heapFree=194724 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #37
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2117s produced=2094 published=1056 droppedLog=0 droppedMqtt=978 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=37 heapFree=199684 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #38
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2177s produced=2154 published=1056 droppedLog=0 droppedMqtt=1038 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=38 heapFree=199512 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #39
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2237s produced=2214 published=1056 droppedLog=0 droppedMqtt=1098 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=39 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #40
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2297s produced=2274 published=1056 droppedLog=0 droppedMqtt=1158 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=40 heapFree=199684 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[LOG] ROTATED #41
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #42
+[STATS] up=2357s produced=2334 published=1056 droppedLog=0 droppedMqtt=1218 wifiConn=1 mqttConn=4 wdtRecov=4 rotations=42 heapFree=199512 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[HANG] SensorTask stops responding (simulated)
+[MQTT] failed rc=-2
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #5)
+[WDT] Sensor restarted OK
+[MQTT] failed rc=-2
+[LOG] ROTATED #43
+[STATS] up=2418s produced=2388 published=1056 droppedLog=0 droppedMqtt=1272 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=43 heapFree=200020 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #44
+[MQTT] failed rc=-2
+[STATS] up=2478s produced=2448 published=1056 droppedLog=0 droppedMqtt=1332 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=44 heapFree=199684 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #45
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2538s produced=2508 published=1056 droppedLog=0 droppedMqtt=1392 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=45 heapFree=199512 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #46
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2598s produced=2568 published=1056 droppedLog=0 droppedMqtt=1452 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=46 heapFree=205228 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #47
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2658s produced=2628 published=1056 droppedLog=0 droppedMqtt=1512 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=47 heapFree=204872 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #48
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2718s produced=2688 published=1056 droppedLog=0 droppedMqtt=1572 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=48 heapFree=204712 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #49
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2778s produced=2748 published=1056 droppedLog=0 droppedMqtt=1632 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=49 heapFree=205224 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #50
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2838s produced=2808 published=1056 droppedLog=0 droppedMqtt=1692 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=50 heapFree=204884 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[LOG] ROTATED #51
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=2898s produced=2868 published=1056 droppedLog=0 droppedMqtt=1752 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=51 heapFree=204712 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[LOG] ROTATED #52
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #53
+[STATS] up=2958s produced=2928 published=1056 droppedLog=0 droppedMqtt=1812 wifiConn=1 mqttConn=4 wdtRecov=5 rotations=53 heapFree=205224 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[HANG] SensorTask stops responding (simulated)
+[MQTT] failed rc=-2
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #6)
+[WDT] Sensor restarted OK
+[MQTT] failed rc=-2
+[LOG] ROTATED #54
+[STATS] up=3018s produced=2982 published=1056 droppedLog=0 droppedMqtt=1866 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=54 heapFree=204332 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #55
+[MQTT] failed rc=-2
+[STATS] up=3078s produced=3042 published=1056 droppedLog=0 droppedMqtt=1926 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=55 heapFree=204712 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3308 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #56
+[MQTT] failed rc=-2
+[STATS] up=3138s produced=3102 published=1056 droppedLog=0 droppedMqtt=1986 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=56 heapFree=205224 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #57
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3198s produced=3162 published=1056 droppedLog=0 droppedMqtt=2046 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=57 heapFree=204852 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #58
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3258s produced=3222 published=1056 droppedLog=0 droppedMqtt=2106 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=58 heapFree=204680 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #59
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3318s produced=3282 published=1056 droppedLog=0 droppedMqtt=2166 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=59 heapFree=205196 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #60
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3378s produced=3342 published=1056 droppedLog=0 droppedMqtt=2226 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=60 heapFree=204860 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #61
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3438s produced=3402 published=1056 droppedLog=0 droppedMqtt=2286 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=61 heapFree=204676 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #62
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[STATS] up=3498s produced=3462 published=1056 droppedLog=0 droppedMqtt=2346 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=62 heapFree=205196 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[LOG] ROTATED #63
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[LOG] ROTATED #64
+[STATS] up=3558s produced=3522 published=1056 droppedLog=0 droppedMqtt=2406 wifiConn=1 mqttConn=4 wdtRecov=6 rotations=64 heapFree=204860 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[HANG] SensorTask stops responding (simulated)
+[MQTT] failed rc=-2
+[WDT] Sensor stalled for 6000 ms -> restarting (recovery #7)
+[WDT] Sensor restarted OK
+[MQTT] failed rc=-2
+[LOG] ROTATED #65
+[STATS] up=3618s produced=3577 published=1056 droppedLog=0 droppedMqtt=2461 wifiConn=1 mqttConn=4 wdtRecov=7 rotations=65 heapFree=204184 heapMin=190224
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3292 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1464 bytes
+  stack Button     min free = 1440 bytes
+  stack Watchdog   min free = 1428 bytes
+  stack Stats      min free = 1112 bytes
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2
+[MQTT] failed rc=-2

@@ -1,0 +1,39 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+E (771) esp_core_dump_flash: No core dump partition found!
+E (772) esp_core_dump_flash: No core dump partition found!
+E (37) esp_littlefs: ../managed_components/joltwallet__littlefs/src/littlefs/lfs.c:1383:error: Corrupted dir pair at {0x0, 0x1}
+
+E (39) esp_littlefs: mount failed,  (-84)
+E (42) esp_littlefs: Failed to initialize LittleFS
+[LOG] LittleFS mounted
+[WIFI] connecting (status=254) ...
+[WIFI] connecting (status=0) ...
+[STATS] up=16s produced=16 published=0 droppedLog=0 droppedMqtt=0 wifiConn=0 mqttConn=0 wdtRecov=0 rotations=0 heapFree=204924 heapMin=199576
+  stack Sensor     min free = 2168 bytes
+  stack Mqtt       min free = 3548 bytes
+  stack Heartbeat  min free = 1536 bytes
+  stack Logger     min free = 1720 bytes
+  stack Button     min free = 2556 bytes
+  stack Watchdog   min free = 2560 bytes
+  stack Stats      min free = 1208 bytes
+[WIFI] connecting (status=0) ...
+[BUTTON] hang requested for SensorTask
+[BUTTON] hang requested for SensorTask
+[HANG] SensorTask stops responding (simulated)
+[WIFI] connecting (status=0) ...
+[WDT] Sensor stalled for 5006 ms -> restarting (recovery #1)
+[WDT] Sensor restarted OK
+[WIFI] connecting (status=0) ...
+[WIFI] connected
+[MQTT] connected (total connects=1)
+[MQTT] connected (total connects=2)
